@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourly</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Protest+Revolution&family=WindSong:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arizonia&family=Dancing+Script:wght@400..700&family=Diphylleia&family=Handlee&family=LXGW+WenKai+TC&family=Mansalva&family=Marck+Script&family=Merienda:wght@300..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rancho&family=Satisfy&family=Special+Elite&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arizonia&family=Dancing+Script:wght@400..700&family=Diphylleia&family=Handlee&family=LXGW+WenKai+TC&family=Mansalva&family=Marck+Script&family=Merienda:wght@300..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rancho&family=Satisfy&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&family=Special+Elite&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arizonia&family=Comfortaa:wght@300..700&family=Dancing+Script:wght@400..700&family=Diphylleia&family=Handlee&family=LXGW+WenKai+TC&family=Mansalva&family=Marck+Script&family=Merienda:wght@300..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rancho&family=Satisfy&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&family=Special+Elite&family=Zain:wght@200;300;400;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+<section id="home">
+    <div class="homeimg1">
+        <div class="header">
+            <div class="row">
+                <h3 style="width: 100px; padding-left: 50px;" ><b>Tourly</b></h3>
+                <ul type="none" class="d-flex justify-content-end" style="margin-right: 600px;">
+                    <li><a class="p-5 text-decoration-none text-black" href="#home">Home</a></li>
+                    <li><a class="p-5 text-decoration-none text-black" href="#Blog">Blog</a></li>
+                    <li><a class="p-5 text-decoration-none text-black" href="#Destinations">Destinations</a></li>
+                    <li><a class="p-5 text-decoration-none text-black" href="#aboutus">About</a></li>
+                    <li><a class="p-5 text-decoration-none text-black" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="homediv1 fs-1">
+        <p class="text-center"><b>Let's Explore The World , <span class="text-warning">Together</span></b></p>
+    </div>
+
+    <div class="homediv2 text-center">
+        <h3 class="text-center text-white"><b>Choose Your Travel Location</b></h3>
+        <div class="col">
+            <input type="text" placeholder="Destination name">
+            <input type="date">
+            <input type="number" placeholder="Price">
+            <button type="button" class="bg-primary border border-3 text-white" style="width: 100px;">Search</button>
+        </div>
+    </div>
+
+</section>
+
+<div><img src="https://images.squarespace-cdn.com/content/v1/53172b1be4b0cc8a5401db4a/5f8be444-7918-4558-aff0-e28069840db3/The+swoosh_VAR+002+copy.png?format=1500w" alt="" width="50%" style="margin-left: 380px;">
+</div>
+
+<section id="features">
+    <div>
+        <h3 class="text-center m-3">Featured From The Blog</h3>
+
+        <div class="row" id="featurebg">
+        </div>
+        <div class=" d-flex justify-content-evenly">
+          <div class="p-3">
+            <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                <img src="https://practicalwanderlust.com/wp-content/uploads/2018/12/2-Week-Bali-Itinerary-and-Travel-Tips-768x384.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h6 class="text-center"><b>The Ultimate (Detailed) Bali Itinerary for 2 Incredible Weeks</b></h6>
+                  <p class="card-text text-justify">Rice paddies, monkeys, sandy beaches, volcanoes, temples: images of Bali … <a href="">[Read More...]</a></p>
+                </div>
+              </div>
+        </div>
+        <div class="p-3">
+          <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+              <img src="https://practicalwanderlust.com/wp-content/uploads/2021/01/Things-to-Do-in-Zion-National-Park-768x384.jpg" alt="...">
+              <div class="card-body">
+                  <h6 class="text-center"><b>The Ultimate Guide to Zion & 9 Awe-Inspiring Things To Do in Zion National Park, Utah</b></h6>
+                <p class="card-text text-justify">Striped sandstone cliffs looming over a lush green valley … <a href="">[Read More...]</a></p>
+              </div>
+            </div>
+      </div>
+      <div class="p-3">
+        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+            <img src="https://practicalwanderlust.com/wp-content/uploads/2020/08/Fall-in-California-768x384.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h6 class="text-center"><b>Fall in California Guide: 21 Places to Go for California Fall Foliage, Pumpkins, Apples, & More</b></h6>
+              <p class="card-text text-justify">Crisp autumn air. Crunchy leaves. Brightly colored… <a href="">[Read More...]</a></p>
+            </div>
+          </div>
+    </div>
+    </div>
+</section>
+
+<div><img src="https://jessieonajourney.com/wp-content/uploads/2020/01/jessie-logos.png" alt="" style="margin-left: 50px;"></div>
+
+
+
+<h1 class="headingh1 m-5 text-center">Your Adventure Starts Now</h1>
+<div><img src="https://theblondeabroad.com/wp-content/uploads/2021/01/Home-Map.png?" alt="" width="70%" height="600px" style="margin-left: 250px;"></div>
+
+<section id="Blog" style="background-image: linear-gradient(rgba(0, 0, 0, 0.267),rgba(0, 0, 0, 0.508)),url(https://cdn.pixabay.com/photo/2017/09/04/16/58/passport-2714675_1280.jpg); background-repeat: no-repeat; background-size: cover; ">
+    <h2 class=" headingh1 text-white text-center mt-5" >Travel By Activity</h2><br>
+    
+    <div>
+        <ul class="nav nav-pills mb-3 justify-content-center" id="pills-tab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active bg-dark text-warning rounded-5 m-2 " id="pills-Adventure-tab" data-bs-toggle="pill" data-bs-target="#pills-Adventure" type="button" role="tab" aria-controls="pills-home" aria-selected="true">Adventure</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link bg-dark text-warning rounded-5 m-2" id="pills-Cultural-tab" data-bs-toggle="pill" data-bs-target="#pills-Cultural" type="button" role="tab" aria-controls="pills-Cultural" aria-selected="false">Cultural</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link bg-dark text-warning rounded-5 m-2" id="pills-foodanddrinks-tab" data-bs-toggle="pill" data-bs-target="#pills-foodanddrinks" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">Food&Drinks</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link bg-dark text-warning rounded-5 m-2" id="pills-traveltips-tab" data-bs-toggle="pill" data-bs-target="#pills-traveltips" type="button" role="tab" aria-controls="pills-traveltips" aria-selected="false">Travel Tips</button>
+          </li>
+      </ul>
+      <div class="tab-content" id="pills-tabContent">
+            <div class="tab-pane fade show active" id="pills-Adventure" role="tabpanel" aria-labelledby="pills-Adventure-tab" tabindex="0">
+                <h4 class="text-center text-white">Adventure</h4>
+
+                <div class="d-flex justify-content-center">
+                  <div class="p-3">
+                    <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                        <img src="https://practicalwanderlust.com/wp-content/uploads/2018/12/2-Week-Bali-Itinerary-and-Travel-Tips-768x384.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="text-center"><b>The Ultimate (Detailed) Bali Itinerary for 2 Incredible Weeks</b></h6>
+                          <p class="card-text text-justify">Rice paddies, monkeys, sandy beaches, volcanoes, temples: images of Bali … <a href="">[Read More...]</a></p>
+                        </div>
+                      </div>
+                </div>
+                <div class="p-3">
+                    <div class="card" style="width: 300px; height: 300px; box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                        <img src="https://practicalwanderlust.com/wp-content/uploads/2020/09/Whale-Watching-in-California-768x384.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="text-center"><b>42 Places to Go Whale Watching in California: The Ultimate Guide</b></h6>
+                          <p class="card-text text-justify">Ah, whales: these majestic, enormous marine mammals have been immortalized  … <a href="./california/placestogo.html">[Read More...]</a></p>
+                        </div>
+                      </div>
+                </div>
+                <div class="p-3">
+                    <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                        <img src="https://practicalwanderlust.com/wp-content/uploads/2021/01/Things-to-Do-in-Zion-National-Park-768x384.jpg" alt="...">
+                        <div class="card-body">
+                            <h6 class="text-center"><b>The Ultimate Guide to Zion & 9 Awe-Inspiring Things To Do in Zion National Park, Utah</b></h6>
+                          <p class="card-text text-justify">Striped sandstone cliffs looming over a lush green valley … <a href="">[Read More...]</a></p>
+                        </div>
+                      </div>
+                </div>
+                
+                </div>
+
+                <div class="d-flex justify-content-center">
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://practicalwanderlust.com/wp-content/uploads/Things-to-do-in-Park-City-UT-feature-768x384.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="text-center"><b>14 Things to do Park City, Utah on a Weekend Getaway</b></h6>
+                              <p class="card-text text-justify">For Jeremy's 30th birthday, we knew we wanted to visit somewhere special… <a href="">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://practicalwanderlust.com/wp-content/uploads/2018/03/Hiking-in-Zion-National-Park-Utah-768x384.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="text-center"><b>10 Incredible Zion Hikes: a Complete Guide To Hiking in Zion National Park</b></h6>
+                              <p class="card-text text-justify">Zion National Park, Utah, is freaking beautiful. It's what… <a href="">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    
+                </div>
+            </div>
+
+        <div class="tab-pane fade show " id="pills-Cultural" role="tabpanel" aria-labelledby="pills-Cultural-tab" tabindex="0">
+                <h4 class="text-center">Cultural</h4>
+
+                <div class="d-flex justify-content-center">
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://culturetravel.in/images/blog/solo-travel-india.png" class="card-img-top" alt="..."height="200px">
+                            <div class="card-body" style="height: 170px;">
+                                <h6 class="text-center"><b>Solo Travel In India : A Roller Coaster Adventure</b></h6>
+                              <p class="card-text text-justify">Embarking on solo travel adventures can be both ... <a href="./solotravel.html">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="p-3">
+                      <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://culturetravel.in/images/blog/kerala-backwaters.png" class="card-img-top" alt="..."height="200px">
+                            <div class="card-body" style="height: 170px;">
+                                <h6 class="text-center"><b>Unraveling the Enchanting Charms of Kerala's Backwaters</b></h6>
+                              <p class="card-text text-justify">Travelling is about experiencing new, attractive and ... <a href="backwaters.html">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://culturetravel.in/images/blog/beachesInAlleppey.jpg" class="card-img-top" alt="..."height="200px">
+                            <div class="card-body" style="height: 170px;">
+                                <h6 class="text-center"><b>Alleppey Homestays: Unveiling the Serene Charms of Kerala</b></h6>
+                              <p class="card-text text-justify">Alleppey homestays offer a unique and authentic experience. Hosted by local families... <a href="alleppey.html">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    
+                </div>
+    
+                <div class="d-flex justify-content-center">
+                    <div class="p-3">
+                      <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://culturetravel.in/images/blog/chembraPeakWayanad.jpg" class="card-img-top" alt="..." height="200px">
+                            <div class="card-body" style="height: 170px;">
+                                <h6 class="text-center"><b>Exploring the best Homestays in Wayanad: A Secret Paradise</b></h6>
+                              <p class="card-text text-justify">Wayanad is nestled amidst the lush Western Ghats...<a href="wayanad.html">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://culturetravel.in/images/blog/bestHomestayInMunnar.jpg" class="card-img-top" alt="..." height="200px">
+                            <div class="card-body" style="height: 170px;">
+                                <h6 class="text-center"><b>Best Homestay in Munnar for an amazing experience:</b></h6>
+                              <p class="card-text text-justify">Munnar, nestled in ... <a href="munnar.html">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    
+                </div>
+        </div>
+
+            <div class="tab-pane fade show " id="pills-foodanddrinks" role="tabpanel" aria-labelledby="pills-foodanddrinks-tab" tabindex="0">
+                <h4 class="text-center">Food & Drinks</h4>
+
+                <div class="d-flex justify-content-center">
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://practicalwanderlust.com/wp-content/uploads/Things-to-do-in-Napa-Valley-768x384.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="text-center"><b>19 Fabulous Things To Do in Napa Valley, California</b></h6>
+                              <p class="card-text text-justify">Napa Valley is a lot of fun, and that's not just the wine talking. Rugged mountains …  <a href="./california/napavalley.html">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="p-3">
+                      <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                          <img src="https://practicalwanderlust.com/wp-content/uploads/2017/04/Grand-Lake-Kitchen-Oakland-600x300.png" class="card-img-top" alt="...">
+                          <div class="card-body">
+                              <h6 class="text-center"><b>Where to Eat in Oakland, California</b></h6>
+                            <p class="card-text text-justify">Chicken & waffles. Steamed dumplings. Spongy injera bread. Sizzling Korean bulgogi. The tastes of Oakland represent … <a href="./california/oakland.html">[Read More...]</a></p>
+                          </div>
+                        </div>
+                  </div>
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://practicalwanderlust.com/wp-content/uploads/2020/08/Fall-in-California-768x384.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="text-center"><b>Fall in California Guide: 21 Places to Go for California Fall Foliage, Pumpkins, Apples, & More</b></h6>
+                              <p class="card-text text-justify">Crisp autumn air. Crunchy leaves. Brightly colored… <a href="./california/fall.html">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    
+                </div>
+    
+            </div>
+
+            <div class="tab-pane fade show " id="pills-traveltips" role="tabpanel" aria-labelledby="pills-traveltips-tab" tabindex="0">
+                <h4 class="text-center">Travel Tips</h4>
+
+                <div class="d-flex justify-content-center">
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://images.squarespace-cdn.com/content/v1/53172b1be4b0cc8a5401db4a/1585597944141-3J11T1GQWIIZW3J6MWT9/IMG_6255.jpg?format=300w" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="text-center"><b>The 26 Best Apps for Travellers</b></h6>
+                              <p class="card-text text-justify">The smartphone is now integral to the travel style of… <a href="">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://images.squarespace-cdn.com/content/v1/53172b1be4b0cc8a5401db4a/1588089274116-13O1N3UHU4BAQZ0ATSQD/IMG_9942.jpg?format=300w" class="card-img-top" alt="..." height="180px">
+                            <div class="card-body">
+                                <h6 class="text-center"><b>How to Manage Your Travel Money Better</b></h6>
+                              <p class="card-text text-justify">Hands up if you get confused … <a href="">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://images.squarespace-cdn.com/content/v1/53172b1be4b0cc8a5401db4a/1585664493881-XO7LYD64S74YXMF3PVA5/20180720-IMG_0677.jpg?format=300w" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h6 class="text-center"><b>How To Pack for a City Break</b></h6>
+                              <p class="card-text text-justify">Everything you need to plan and prepare for your … <a href="">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    
+                </div>
+    
+                <div class="d-flex justify-content-center">
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://images.squarespace-cdn.com/content/v1/53172b1be4b0cc8a5401db4a/1585337615952-0R8TOHHUQHTVSMBTFIUN/DSC06212.jpg?format=300w" class="card-img-top" alt="..." height="180px">
+                            <div class="card-body">
+                                <h6 class="text-center"><b>A Beginner's Guide to Airbnb</b></h6>
+                              <p class="card-text text-justify">Airbnb has completely changed the game for travellers. No longer do we to have face the … <a href="">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://images.squarespace-cdn.com/content/v1/53172b1be4b0cc8a5401db4a/1596797080929-LO6MPU7PT546KR1768W9/IMG_4798.jpg?format=300w" class="card-img-top" alt="..." height="180px">
+                            <div class="card-body">
+                                <h6 class="text-center"><b>What To Put in a Travel First Aid Kit</b></h6>
+                              <p class="card-text text-justify">That headache, blister, cut, scrape, bite or sting never … <a href="">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="p-3">
+                        <div class="card" style="width: 300px; height: 300px;box-shadow: 10px 10px 10px rgb(163, 163, 191);">
+                            <img src="https://images.squarespace-cdn.com/content/v1/53172b1be4b0cc8a5401db4a/1585338278672-7N3SE1K5AJM2LHSV35W2/DSC05252.jpg?format=300w" class="card-img-top" alt="..." height="180px">
+                            <div class="card-body">
+                                <h6 class="text-center"><b>How to Travel Better, Wherever You Go</b></h6>
+                              <p class="card-text text-justify">At Along Dusty Roads, we want to travel well … <a href="">[Read More...]</a></p>
+                            </div>
+                          </div>
+                    </div>
+                    
+                </div>
+            </div>
+
+            </div>
+            </div>
+        </div>
+    </div>
+
+
+
+</section>
+
+<section id="Destinations">
+<div class="row">
+    <div class="col"><img src="https://images.squarespace-cdn.com/content/v1/53172b1be4b0cc8a5401db4a/5f8be444-7918-4558-aff0-e28069840db3/The+swoosh_VAR+002+copy.png?format=1500w" alt="" width="50%" style="margin-left: 380px;"></div>
+
+    <div class="parent d-flex justify-content-around" style="width: 100%;">
+      <div class="child bg-1"></div>
+      <div class="child bg-2"></div>
+      <div class="child bg-3"></div>
+      <div class="child bg-4"></div>
+    </div>
+
+<div class="destinationdiv text-center p-4 m-4" style="background-color: #f3735d;">
+  <h1>Destinations</h2>
+  <h3>where’s your next adventure?</h4>
+</div>
+
+    <div>
+        <div class="accordion" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                    India
+              </button>
+            </h2>
+            <div id="collapse1" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body text-center">
+                <div><p><a href="solotravel.html">Solo Travel In India : A Roller Coaster Adventure</a></p></div>
+                <div><p><a href="backwaters.html">Unraveling the Enchanting Charms of Kerala's Backwaters</a></p></div>
+                <div><p><a href="alleppey.html">Alleppey Homestays: Unveiling the Serene Charms of Kerala</a></p></div>
+                <div><p><a href="wayanad.html">Exploring the best Homestays in Wayanad: A Secret Paradise</a></p></div>
+                <div><p><a href="munnar.html">Best Homestay in Munnar for an amazing experience:</a></p></div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button text-center" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="true" aria-controls="collapseTwo">
+                    Switzerland
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body text-center">
+                <div><p><a href="./switzerland/heidishome.html">A Trip for Literature Lovers: Heidi’s Home in Switzerland</a></p></div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                Canada
+              </button>
+            </h2>
+            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body text-center">
+                <div><p><a href="./canada/5things.html">Five Things to Do in Calgary</a></p></div>
+                <div><p><a href="./canada/coolthings.html">Cool Things To Do in Edmonton, Canada</a></p></div>
+                <div><p><a href="./canada/jasperpark.html">Things You Have to Do in Jasper National Park</a></p></div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                California
+              </button>
+            </h2>
+            <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body text-center">
+                <div><p><a href="./california/fall.html">Places to Go for California Fall Foliage, Pumpkins, Apples, & More</a></p></div>
+                <div><p><a href="./california/napavalley.html">Fabulous Things To Do in Napa Valley,California</a></p></div>
+                <div><p><a href="./california/oakland.html">Where to Eat in Oakland, California</a></p></div>
+                <div><p><a href="./california/placestogo.html">Places to Go Whale Watching in California</a></p></div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                France
+              </button>
+            </h2>
+            <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body text-center">
+                <div><p><a href="./France/frenchopen.html">What to Expect at Roland-Garros: Attending the French Open in Paris</a></p></div>
+                <div><p><a href="./France/paris.html">Love in the City of Light: What to Do in Paris</a></p></div>
+                <div><p><a href="./France/monaco.html">One day in Monaco: Lifestyles of the Rich and the Famous</a></p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+</section>
+
+<div class="row">
+    <div class="col"><img src="https://images.squarespace-cdn.com/content/v1/53172b1be4b0cc8a5401db4a/5f8be444-7918-4558-aff0-e28069840db3/The+swoosh_VAR+002+copy.png?format=1500w" alt="" width="50%" style="margin-left: 380px;"></div>
+
+<section id="aboutus">
+  <div class="mt-5" style="background-image: linear-gradient(rgba(0, 0, 0, 0.118),rgba(0, 0, 0, 0.222)), url(https://cdn.pixabay.com/photo/2020/07/03/06/12/people-5365324_1280.jpg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+    <h2 class="text-center p-3">Our Travel Philosophy</h1>
+    <div class="row">
+      <div class="col" style="margin-left: 270px; margin-top: 50px;">
+        <p class="mt-4 text-justify text-white">Welcome to Tourly– your gateway to exploring the world’s most breathtaking destinations, unique cultures, and culinary delights! We are passionate travelers who believe in sharing the wonders of our world through engaging stories, stunning photography, and practical travel tips <br> <br> <b class="fs-5" style="color: brown;">We want to help you to travel more, travel better.</b> <br></p>
+
+        <p class="text-justify text-white"><b style="color: rgb(146, 72, 72); font-style: italic;">Our Mission: </b><br>To inspire, educate, and equip travelers with the knowledge and motivation to embark on their own adventures. Whether you’re a seasoned traveler or planning your first trip, we aim to provide you with the insights and resources you need to make the most of your journey.</p>
+
+        <p class="text-justify text-white" ><b style="color: rgb(146, 72, 72); font-style: italic;">Meet the Team: </b><br>Our team is a group of dedicated wanderers, food enthusiasts, and cultural explorers. We bring together our diverse experiences and backgrounds to create content that resonates with every kind of traveler. From solo backpacking to luxurious getaways, we’ve got stories and tips that cater to all.</p>
+      </div>
+      <div class="col">
+        <img class="mt-4" src="https://cdn.pixabay.com/photo/2020/07/08/04/12/work-5382501_640.jpg" alt="" width="300px" height="200px" style="margin-bottom: 20px;"><br>
+        <img src=" https://cdn.pixabay.com/photo/2015/08/11/23/13/employees-885338_1280.jpg" alt="" width="300px" height="250px" style="margin-bottom: 50px;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="query" style="margin-top: 50px;">
+    <div class="querydiv">
+      <p class="fs-5 text-center"><b>HAVE SOMETHING TO SAY?</b><br></p>
+      <p class="fs-1 text-center"><b>GET IN TOUCH</b></p>
+      <div style="margin-left: 635px;">
+        <input type="text" placeholder="Enter Name"><br><br>
+        <input type="email" placeholder="Enter Emailid"><br><br>
+        <input type="text" placeholder="Subject"><br><br>
+        <textarea placeholder="Message"></textarea><br><br>
+        <button class="text-white bg-dark border border-3" style="width: 100px; margin-left: 30px; margin-bottom: 30px;">SUBMIT</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="bgplane"></div>
+
+<footer style="background-image: url(https://cdn.pixabay.com/photo/2024/02/09/13/03/beach-8563083_1280.jpg); background-repeat: no-repeat; background-size: cover; background-position: center;">
+  <div class="querydiv2 d-flex justify-content-center">
+    <p class="text-center p-3"><img src="https://t4.ftcdn.net/jpg/05/87/34/91/240_F_587349174_rx3ixIOQtcoekKLbJ1eQJ0iLcakzAuc0.jpg" alt="" width="50px" height="50px" style="margin-top: 15px;"></p>
+    <p class="text-center p-3"><b><img src="https://t3.ftcdn.net/jpg/05/45/38/52/240_F_545385209_X8Mub4Fo545bws0s1ygcVU8Yvo5TSyRs.jpg" alt="" width="50px" height="50px" style="margin-top: 15px;"></b></p>
+    <p class="text-center p-3"><img src="https://t3.ftcdn.net/jpg/05/39/89/72/240_F_539897264_TpD2l7wxoK7XgEW8ODpF601ZlFSosSro.jpg" alt="" width="50px" height="50px" style="margin-top: 15px;"></p>
+  </div>
+  <div id="search1" class="mt-5 mb-5">
+    <h2 class=" text-center m-2 text-dark">Explore By Destination</h2>
+    <div class=" row" style="width: 50%; margin: auto;background-color:bisque;">
+        <div class="col-6 dropdown">
+            <button class="btn dropdown-toggle mt-4" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="width: 300px; color:brown;">
+              By Destination
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+        </div>
+        <div class="col-6 mt-4">
+        <input type="text" placeholder="Search The Site">
+        </div>
+    </div>
+</div>
+</footer>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
